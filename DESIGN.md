@@ -1,6 +1,6 @@
 # Design Document
 
-By OM PANDEY
+By SUBHAM KUMAR
 
 Video overview: https://youtu.be/Bi7lXzMfBdg
 
