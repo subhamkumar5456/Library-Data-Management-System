@@ -2,8 +2,6 @@
 
 By SUBHAM KUMAR
 
-Video overview: https://youtu.be/Bi7lXzMfBdg
-
 ## Scope
 
 
